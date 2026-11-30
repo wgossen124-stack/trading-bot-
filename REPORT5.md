@@ -6,7 +6,7 @@
 > aber gegen Nichtstun. Läuft auf ausdrücklichen Wunsch als Forward-Test.
 > Details: BOT3-ERSATZ-KRITERIEN.md
 
-> Aktualisiert: 2026-11-30 01:05 UTC · Lauf #1124 · 1D · SMA150 · long/flat, kein Hebel
+> Aktualisiert: 2026-11-30 09:51 UTC · Lauf #1125 · 1D · SMA150 · long/flat, kein Hebel
 >
 > Läufe wegen veralteter Daten übersprungen: 0
 
