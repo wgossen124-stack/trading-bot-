@@ -6,7 +6,7 @@
 > aber gegen Nichtstun. Läuft auf ausdrücklichen Wunsch als Forward-Test.
 > Details: BOT3-ERSATZ-KRITERIEN.md
 
-> Aktualisiert: 2026-12-28 17:50 UTC · Lauf #1209 · 1D · SMA150 · long/flat, kein Hebel
+> Aktualisiert: 2026-12-29 01:29 UTC · Lauf #1210 · 1D · SMA150 · long/flat, kein Hebel
 >
 > Läufe wegen veralteter Daten übersprungen: 0
 
@@ -18,16 +18,16 @@
 
 | Pair | Kurs | SMA150 | Soll |
 |---|---|---|---|
-| BTC | 49256.1 | 69989.1 | flach |
-| ETH | 1577.99 | 2123.79 | flach |
-| SOL | 59.7500 | 88.3496 | flach |
-| BNB | 464.010 | 644.395 | flach |
-| XRP | 0.789000 | 1.16651 | flach |
-| DOGE | 0.0480200 | 0.0727929 | flach |
-| AVAX | 5.70200 | 7.81311 | flach |
-| LINK | 7.69800 | 10.4847 | flach |
-| LTC | 41.7900 | 50.9407 | flach |
-| DOT | 0.530000 | 0.877897 | flach |
+| BTC | 48991.0 | 69896.6 | flach |
+| ETH | 1573.62 | 2121.87 | flach |
+| SOL | 60.0700 | 88.2646 | flach |
+| BNB | 462.730 | 643.568 | flach |
+| XRP | 0.772400 | 1.16459 | flach |
+| DOGE | 0.0474900 | 0.0726458 | flach |
+| AVAX | 5.63600 | 7.80815 | flach |
+| LINK | 7.58200 | 10.4808 | flach |
+| LTC | 39.8200 | 50.9109 | flach |
+| DOT | 0.523400 | 0.876331 | flach |
 
 ## Letzte Trades
 
